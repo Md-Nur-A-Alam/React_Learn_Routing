@@ -1,0 +1,9 @@
+.active{
+    background-color: white;
+    border-radius: 12px;
+    color: black;
+}
+
+.card{
+    border: 2px solid;
+}
